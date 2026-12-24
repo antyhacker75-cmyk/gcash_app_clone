@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:gcash_app_clone/core/common/app_color.dart';
 import 'package:gcash_app_clone/data/mock_data.dart';
 import 'package:gcash_app_clone/ui/widgets/service_image_button.dart';
+import 'package:gcash_app_clone/ui/screens/send_flow_screen.dart';
 
 class HomeContent extends StatelessWidget {
   static String routeName = 'HomeContent';
@@ -16,7 +17,7 @@ class HomeContent extends StatelessWidget {
         const SizedBox(height: 10),
         _buildWalletSection(),
         const SizedBox(height: 20),
-        _buildQuickActions(),
+        _buildQuickActions(context),
         const SizedBox(height: 20),
         _buildPromotionsSection(),
       ],
@@ -148,14 +149,16 @@ class HomeContent extends StatelessWidget {
     );
   }
 
-  Widget _buildQuickActions() {
+  Widget _buildQuickActions(BuildContext context) {
     return GridView.count(
       shrinkWrap: true,
       crossAxisCount: 4,
       //childAspectRatio: 0.75,
       physics: const NeverScrollableScrollPhysics(),
       children: [
-        ServiceImageButton(image: 'assets/icons/send.png', text: 'Send', onTap: () {}),
+        ServiceImageButton(image: 'assets/icons/send.png', text: 'Send', onTap: () {
+          Navigator.push(context, MaterialPageRoute(builder: (_) => const SendFlowScreen()));
+        }),
         ServiceImageButton(image: 'assets/icons/load.png', text: 'Load', onTap: () {}),
         ServiceImageButton(image: 'assets/icons/transfer.png', text: 'Transfer', onTap: () {}),
         ServiceImageButton(image: 'assets/icons/bills.png', text: 'Bills', onTap: () {}),
