@@ -156,7 +156,9 @@ class HomeContent extends StatelessWidget {
       //childAspectRatio: 0.75,
       physics: const NeverScrollableScrollPhysics(),
       children: [
-        ServiceImageButton(image: 'assets/icons/send.png', text: 'Send', onTap: () {\n          Navigator.push(context, MaterialPageRoute(builder: (_) => const SendFlowScreen()));\n        }),
+        ServiceImageButton(image: 'assets/icons/send.png', text: 'Send', onTap: () {
+          Navigator.push(context, MaterialPageRoute(builder: (_) => const SendFlowScreen()));
+        }),
         ServiceImageButton(image: 'assets/icons/load.png', text: 'Load', onTap: () {}),
         ServiceImageButton(image: 'assets/icons/transfer.png', text: 'Transfer', onTap: () {}),
         ServiceImageButton(image: 'assets/icons/bills.png', text: 'Bills', onTap: () {}),
