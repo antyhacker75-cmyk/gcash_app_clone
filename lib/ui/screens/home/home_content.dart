@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:gcash_app_clone/core/common/app_color.dart';
 import 'package:gcash_app_clone/data/mock_data.dart';
 import 'package:gcash_app_clone/ui/widgets/service_image_button.dart';
+import 'package:gcash_app_clone/ui/screens/send_flow_screen.dart';
 
 class HomeContent extends StatelessWidget {
   static String routeName = 'HomeContent';
@@ -155,7 +156,7 @@ class HomeContent extends StatelessWidget {
       //childAspectRatio: 0.75,
       physics: const NeverScrollableScrollPhysics(),
       children: [
-        ServiceImageButton(image: 'assets/icons/send.png', text: 'Send', onTap: () {}),
+        ServiceImageButton(image: 'assets/icons/send.png', text: 'Send', onTap: () {\n          Navigator.push(context, MaterialPageRoute(builder: (_) => const SendFlowScreen()));\n        }),
         ServiceImageButton(image: 'assets/icons/load.png', text: 'Load', onTap: () {}),
         ServiceImageButton(image: 'assets/icons/transfer.png', text: 'Transfer', onTap: () {}),
         ServiceImageButton(image: 'assets/icons/bills.png', text: 'Bills', onTap: () {}),
