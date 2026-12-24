@@ -17,7 +17,7 @@ class HomeContent extends StatelessWidget {
         const SizedBox(height: 10),
         _buildWalletSection(),
         const SizedBox(height: 20),
-        _buildQuickActions(),
+        _buildQuickActions(context),
         const SizedBox(height: 20),
         _buildPromotionsSection(),
       ],
@@ -149,7 +149,7 @@ class HomeContent extends StatelessWidget {
     );
   }
 
-  Widget _buildQuickActions() {
+  Widget _buildQuickActions(BuildContext context) {
     return GridView.count(
       shrinkWrap: true,
       crossAxisCount: 4,
