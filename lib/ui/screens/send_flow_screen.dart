@@ -147,7 +147,7 @@ class _SendFlowScreenState extends State<SendFlowScreen> {
         borderRadius: BorderRadius.circular(10),
         border: Border.all(color: const Color(0xFFB8D7FF)),
       ),
-      child: const Row(
+      child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Icon(Icons.info_outline, color: AppColor.primaryDarkerColor),
